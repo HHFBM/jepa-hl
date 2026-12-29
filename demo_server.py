@@ -17,7 +17,9 @@ class Request(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path in ('/','/index.html'):
             self.server.last=time.monotonic()
-            self.send_body(200,(root/'index.html').read_bytes(),'text/html')
+            page = root/'index.html'
+            if not page.is_file(): page = root/'JEPA-Lab.html'
+            self.send_body(200,page.read_bytes(),'text/html')
         elif self.path=='/mode':self.send_body(200,b'{"engine":"MuJoCo"}')
         else:self.send_body(404,b'{}')
     def do_POST(self):
