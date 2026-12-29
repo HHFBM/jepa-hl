@@ -169,9 +169,9 @@ def main():
     for side in (left, right):
         keys.update(range(0, side["steps"]+1, side["step"]))
     frames = {k: draw_layout(left, right, k) for k in sorted(keys)}
-    write_mp4(args.output/"demo.mp4", frames, finish)
-    write_preview(args.output/"demo.webp", frames)
-    for file in ("demo.mp4", "demo.webp"):
+    write_mp4(args.output/"recovery.mp4", frames, finish)
+    write_preview(args.output/"recovery.webp", frames)
+    for file in ("recovery.mp4", "recovery.webp"):
         print(file, (args.output/file).stat().st_size)
     print("Seconds:", finish/FPS + HOLD, "Layout frames:", len(frames))
 

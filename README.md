@@ -1,10 +1,19 @@
 # JEPA-HL · Five robot tasks in 4,856 bytes
 
-**What happens when someone nudges a block halfway through a grasp?** Watch the green **E** at 6 seconds. Both controllers face the same push. The one on the right takes a fresh look and finishes spelling **JEPA**.
+One Python controller runs five tasks on two simulated PiPER arms. Watch the wrist cameras during the cube turn and earbud insertion. At **1:08**, a push moves the green **E** by 33.3 mm. The original controller misses the row and the revised one recovers.
 
-[![Two simulated PiPER arms try the same task. The original controller fails on the left. The revised controller recovers on the right.](media/demo.webp)](https://github.com/HHFBM/jepa-hl/raw/refs/heads/main/media/demo.mp4)
+[![Five MuJoCo tasks with synchronized table and wrist views, followed by a side-by-side recovery test](media/demo.webp)](https://github.com/HHFBM/jepa-hl/raw/refs/heads/main/media/demo.mp4)
 
-[**Watch the 15-second MP4**](https://github.com/HHFBM/jepa-hl/raw/refs/heads/main/media/demo.mp4) · [Interactive replay (download HTML)](JEPA-Lab.html) · [Readable Python](policy_readable.py) · [中文说明](README.zh-CN.md)
+[**Full demo · 1:23 · MP4**](https://github.com/HHFBM/jepa-hl/raw/refs/heads/main/media/demo.mp4) · [15-second comparison](https://github.com/HHFBM/jepa-hl/raw/refs/heads/main/media/recovery.mp4) · [Interactive replay](JEPA-Lab.html) · [Readable Python](policy_readable.py) · [中文说明](README.zh-CN.md)
+
+| Time | What to watch |
+|---|---|
+| 0:03 | The arms alternate to spell JEPA. |
+| 0:20 | Each gripper rotates a pen upright and places it in the same cup. |
+| 0:40 | One arm steadies the cube while the other turns a face 90°. |
+| 0:48 | The right arm seats an earbud. The left closes the lid. |
+| 1:00 | Both controllers face the same push under reduced camera gain. |
+| 1:19 | Results on 500 paired trials. |
 
 This is a MuJoCo experiment based on [Jiayi Weng’s challenge](https://x.com/Trinkle23897/status/2137792253796175998). JEPA here means the **four physical letters**. We used [Heuristic Learning](https://trinkle23897.github.io/beating-neural-nets/) to improve an existing robot controller by editing its Python source after observing failures. At runtime the controller gets a task ID and RGB images. The controller runs without a neural network, language model or demonstration data.
 
@@ -36,7 +45,7 @@ Following the [author’s note on randomized starts and separate evaluation](htt
 
 ## Try it
 
-Download [JEPA-Lab.html](JEPA-Lab.html) with GitHub’s **Download raw file** button and open it locally. The Chinese-language viewer includes three synchronized replays, code differences and all eight submissions. The preview above is the second held-out push trial at 2× speed. The green E moved 33.3 mm.
+Download [JEPA-Lab.html](JEPA-Lab.html) with GitHub’s **Download raw file** button and open it locally. The Chinese-language viewer includes three synchronized replays, code differences and all eight submissions. The 83-second film replays the first held-out example of each task except recovery, which uses the second push trial. The simulator records 20 control poses per second and the film shows them at 30 fps (1.5×), with a pause at each result. Additional cameras and the orange tracking ring are for viewers only. The 15-second clip shows the same push at 2×.
 
 To check the archive with Python 3.12 and no external packages, run these commands from the repository root. They verify the records and rebuild the viewer as `index.html`.
 
@@ -63,7 +72,8 @@ The archive contains [round 1](round1), [round 2](round2) and 57 candidate devel
 
 - `python pipeline.py replay ../hl_replay --jobs 8` reruns the archived submissions on the development seeds and draws a **new** final test. Choose a directory that does not exist.
 - `python pipeline.py generate ../hl_new --jobs 8 --parallel 2` starts eight new sessions with an authenticated Codex CLI. This optional workflow incurs model usage and executes generated code. Use an isolated environment. Outputs can differ from the archived run.
-- To regenerate the MP4 and animated preview from the recorded head-camera samples, install `imageio-ffmpeg` and run `python media/render.py demo3.json`. The renderer needs Segoe UI and Consolas or the DejaVu fonts.
+- To regenerate the full MP4 and animated preview, install `imageio-ffmpeg` after setting up the simulator and run `python media/showcase.py`. The renderer checks the replayed trials against the original logs before composing the film.
+- To render the original short comparison from archived frames, run `python media/render.py demo3.json`. Both renderers use Segoe UI and Consolas or the DejaVu fonts.
 
 Use Python without `-O` so verification assertions run. Simulation was tested on Windows with Python 3.12, NumPy 1.26.4 and MuJoCo 3.3.7. Graphics drivers can affect pixel values.
 

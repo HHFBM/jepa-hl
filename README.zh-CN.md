@@ -1,10 +1,19 @@
 # JEPA-HL · 4,856 字节的双臂控制程序
 
-看第 6 秒的绿色 **E**。两边受到相同的推力，字母偏移了 33.3 毫米。右边的机械臂退回去重新看了一眼，最后把四个字母排成了 JEPA。
+同一份 Python 程序控制两条模拟机械臂完成五项任务。转魔方和放耳机时，右侧能看到腕部相机拍到的细节。留意 **1 分 08 秒**，绿色 **E** 被推开 33.3 毫米，右边的机械臂退回去重新观察，最后把四个字母排成了 JEPA。
 
-[![相同场景和推力下，左侧初始程序失败，右侧经过两轮改写的程序完成排列](media/demo.webp)](https://github.com/HHFBM/jepa-hl/raw/refs/heads/main/media/demo.mp4)
+[![五项双臂仿真任务的全景与特写，最后一项展示两版策略受扰后的动作](media/demo.webp)](https://github.com/HHFBM/jepa-hl/raw/refs/heads/main/media/demo.mp4)
 
-[15 秒演示视频](https://github.com/HHFBM/jepa-hl/raw/refs/heads/main/media/demo.mp4) · [下载离线交互页面](JEPA-Lab.html) · [带注释的策略](policy_readable.py) · [English](README.md)
+[**完整版 · 1 分 23 秒 · MP4**](https://github.com/HHFBM/jepa-hl/raw/refs/heads/main/media/demo.mp4) · [15 秒对照短片](https://github.com/HHFBM/jepa-hl/raw/refs/heads/main/media/recovery.mp4) · [离线交互页面](JEPA-Lab.html) · [带注释的策略](policy_readable.py) · [English](README.md)
+
+| 时间 | 演示内容 |
+|---|---|
+| 0:03 | 双臂交替抓取字母，排成 JEPA |
+| 0:20 | 将两支平放的笔逐支竖起，放入同一个杯子 |
+| 0:40 | 左臂固定魔方，右臂转动一个面 90° |
+| 0:48 | 右臂将一只耳机放入左槽，左臂合盖 |
+| 1:00 | 降低相机增益，比较两版策略在同一推力下的反应 |
+| 1:19 | 同一批 500 次测试的结果 |
 
 ## 代码是怎么学会的？
 
@@ -35,7 +44,7 @@
 
 ## 自己试一遍
 
-在 [JEPA-Lab.html](JEPA-Lab.html) 的 GitHub 文件页点击 **Download raw file**，下载后双击打开，即可查看三段同步回放、八份提交和代码差异。视频来自留出测试的第二个受扰样本，以两倍速播放。
+在 [JEPA-Lab.html](JEPA-Lab.html) 的 GitHub 文件页点击 **Download raw file**，下载后双击打开，即可查看三段同步回放、八份提交和代码差异。长版视频的前四项各取对应任务的第一个留出样本，最后一项使用第二个受扰样本。视频以 1.5 倍速播放，每项结束后短暂停留。额外机位和橙色标记仅供观众观看。原来的 15 秒短片以两倍速播放同一个受扰样本。
 
 只用 Python 3.12 标准库即可核对原始记录和重建离线页面。请在仓库根目录执行，保留 Python 断言。
 
