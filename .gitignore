@@ -1,0 +1,16 @@
+# Third-party models are pulled on demand.
+scene/
+__pycache__/
+*.py[cod]
+*.npy
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.env
+/index.html
+/preview.html
+/fit/
+/round2/S/trace.py
+/media/poster.png
+/media/demo.gif

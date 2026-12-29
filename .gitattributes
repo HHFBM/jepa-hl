@@ -1,0 +1,10 @@
+# Preserve exact byte counts and SHA-256 values in the archived runs.
+* -text
+*.gif binary
+*.mp4 binary
+*.png binary
+*.md text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.webp binary

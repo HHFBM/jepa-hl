@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JEPA Lab · 启发式学习实验</title><style>/*STYLE*/</style></head>
+<body>
+<header><div class="wrap bar"><div class="brand"><svg width="32" height="32" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#e94f24"/><g stroke="white" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M8 13v10l5 3 5-3V13l5-3 5 3v10M8 13l5-3m10 16 5-3"/></g></svg><b>JEPA <span>Lab</span></b><em>Heuristic Learning</em></div><div class="links"><button id="help">实验方法</button><button class="black" id="download">下载策略 ↓</button></div></div></header>
+<main class="wrap">
+<div class="bar intro"><div><div class="kicker">双臂操作　/　代码迭代实验</div><h1>让机械臂适应变化的画面</h1><p>八个独立编程会话用两轮实验改写控制策略。选择一轮，对照相同场景中的动作和源码。</p></div><div class="count"><strong id="total"></strong><span>五项封存测试 · 通过 / 总数</span></div></div>
+<nav id="route" aria-label="查看实验阶段"></nav>
+<div class="workspace">
+<section class="card compare">
+<div class="bar head"><h2 id="replaytitle"></h2><button id="fresh">新场景实测 ↗</button></div>
+<div class="twoup"><div><div class="bar tag" id="leftHead"></div><img id="leftImg" alt="左侧策略仿真画面"></div><div><div class="bar tag" id="rightHead"></div><img id="rightImg" alt="右侧策略仿真画面"></div></div>
+<div class="bar scrub"><button id="go" aria-label="播放或暂停">▶</button><b id="time"></b><input id="range" type="range" aria-label="调整仿真时间" min="0" value="0" step=".01"><span id="length"></span><button id="pace">2×</button></div>
+<div class="story"><p id="story"></p><div class="bar"><span id="seed"></span><button id="end">查看终态 ↗</button></div></div>
+</section>
+<section class="card data"><div class="bar head"><h2 id="rtitle"></h2><em id="n"></em></div><div id="scores"></div><div id="explain"></div></section>
+</div>
+<section id="review" class="card">
+<div class="bar head"><h2 id="picked"></h2><div id="modes"><button data-k="changes">代码差异</button><button data-k="notes">实验记录</button><button data-k="score">五项得分</button></div></div>
+<div id="inspector"></div>
+</section>
+<div class="bar bottom"><span>MuJoCo 3.3.7　·　双 PiPER　·　20 Hz 控制　·　无示范数据</span><a href="https://trinkle23897.github.io/beating-neural-nets/" target="_blank" rel="noreferrer">Weng 的 HL 原文 ↗</a></div>
+</main>
+<dialog id="modal"><div class="bar head"><h2 id="modalTitle"></h2><button id="close">关闭 ✕</button></div><div id="content"></div></dialog>
+<script id="json" type="application/json">@@JSON@@</script><script>/*APP*/</script>
+</body></html>

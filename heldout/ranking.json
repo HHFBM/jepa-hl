@@ -1,0 +1,107 @@
+{
+ "stage": 3,
+ "results": {
+  "seed": {
+   "file": "seed.py",
+   "bytes": 4955,
+   "sha256": "4997454dcd717783b85370a2f399d76c5e6bc543a020f863460d2a7dbd4612b1",
+   "wins": {
+    "jepa": 31,
+    "push": 31,
+    "pen": 92,
+    "cube": 63,
+    "airpods": 70
+   },
+   "n": 100,
+   "total": 287,
+   "clean": {
+    "jepa": 20,
+    "push": 20,
+    "pen": 20,
+    "cube": 20,
+    "airpods": 20
+   },
+   "shifted": {
+    "jepa": 11,
+    "push": 11,
+    "pen": 72,
+    "cube": 43,
+    "airpods": 50
+   },
+   "improved": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "lost": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "errors": {
+    "ValueError missing perturbation": 7,
+    "ValueError zero-size array to reduction operation minim": 36
+   },
+   "log_sha": "89cb3229c49e8a32ccd84aed0da31dff6d70acaa9053b164c2b17096c0d7766e",
+   "minimum": 31
+  },
+  "final": {
+   "file": "heldout/policy.py",
+   "bytes": 4856,
+   "sha256": "c9a5e9f574d2e28f282012ba5824153257cf784be04782c5ba9ff224e469e530",
+   "wins": {
+    "jepa": 1000,
+    "push": 1000,
+    "pen": 1000,
+    "cube": 1000,
+    "airpods": 1000
+   },
+   "n": 1000,
+   "total": 5000,
+   "clean": {
+    "jepa": 200,
+    "push": 200,
+    "pen": 200,
+    "cube": 200,
+    "airpods": 200
+   },
+   "shifted": {
+    "jepa": 800,
+    "push": 800,
+    "pen": 800,
+    "cube": 800,
+    "airpods": 800
+   },
+   "improved": {
+    "jepa": 69,
+    "push": 69,
+    "pen": 8,
+    "cube": 37,
+    "airpods": 30
+   },
+   "lost": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "errors": {},
+   "log_sha": "6e1511f5a352bc42cdc8845f047c943ea2b3a35d94ca17f93d6542e32213db0a",
+   "minimum": 1000,
+   "lower95_family": {
+    "jepa": 0.9954054173515269,
+    "push": 0.9954054173515269,
+    "pen": 0.9954054173515269,
+    "cube": 0.9954054173515269,
+    "airpods": 0.9954054173515269
+   }
+  }
+ },
+ "selected": "final",
+ "sha256": "c9a5e9f574d2e28f282012ba5824153257cf784be04782c5ba9ff224e469e530"
+}

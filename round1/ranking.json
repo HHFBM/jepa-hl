@@ -1,0 +1,241 @@
+{
+ "stage": 1,
+ "results": {
+  "parent": {
+   "file": "seed.py",
+   "bytes": 4955,
+   "sha256": "4997454dcd717783b85370a2f399d76c5e6bc543a020f863460d2a7dbd4612b1",
+   "wins": {
+    "jepa": 6,
+    "push": 7,
+    "pen": 23,
+    "cube": 12,
+    "airpods": 22
+   },
+   "n": 24,
+   "total": 70,
+   "clean": {
+    "jepa": 5,
+    "push": 5,
+    "pen": 5,
+    "cube": 5,
+    "airpods": 5
+   },
+   "shifted": {
+    "jepa": 1,
+    "push": 2,
+    "pen": 18,
+    "cube": 7,
+    "airpods": 17
+   },
+   "improved": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "lost": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "errors": {
+    "ValueError missing perturbation": 3,
+    "ValueError zero-size array to reduction operation minim": 3
+   },
+   "log_sha": "f41db37c83d303178312b2b47e08dacb36f09367ef5f7d2fedfa76b68f406adb",
+   "minimum": 6
+  },
+  "W": {
+   "file": "round1/W/choice.py",
+   "bytes": 4913,
+   "sha256": "058a49224e768909a8d18188c23ae74365da2b699c20ff16c199e382e343b9f2",
+   "wins": {
+    "jepa": 23,
+    "push": 23,
+    "pen": 24,
+    "cube": 24,
+    "airpods": 24
+   },
+   "n": 24,
+   "total": 118,
+   "clean": {
+    "jepa": 5,
+    "push": 5,
+    "pen": 5,
+    "cube": 5,
+    "airpods": 5
+   },
+   "shifted": {
+    "jepa": 18,
+    "push": 18,
+    "pen": 19,
+    "cube": 19,
+    "airpods": 19
+   },
+   "improved": {
+    "jepa": 17,
+    "push": 17,
+    "pen": 1,
+    "cube": 12,
+    "airpods": 2
+   },
+   "lost": {
+    "jepa": 0,
+    "push": 1,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "errors": {},
+   "log_sha": "c3a020fd9adc3a826f5283ad6b21d852ff885e9e782cf0a15407e5a0e6715850",
+   "minimum": 23
+  },
+  "X": {
+   "file": "round1/X/choice.py",
+   "bytes": 4916,
+   "sha256": "b7fee8bb8691bdcc64de959210c81aeecf9310b914cf30f51db82b25b8e90208",
+   "wins": {
+    "jepa": 22,
+    "push": 23,
+    "pen": 24,
+    "cube": 24,
+    "airpods": 24
+   },
+   "n": 24,
+   "total": 117,
+   "clean": {
+    "jepa": 5,
+    "push": 5,
+    "pen": 5,
+    "cube": 5,
+    "airpods": 5
+   },
+   "shifted": {
+    "jepa": 17,
+    "push": 18,
+    "pen": 19,
+    "cube": 19,
+    "airpods": 19
+   },
+   "improved": {
+    "jepa": 16,
+    "push": 16,
+    "pen": 1,
+    "cube": 12,
+    "airpods": 2
+   },
+   "lost": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "errors": {
+    "ValueError missing perturbation": 1
+   },
+   "log_sha": "68eb14cc9ff8e535e1082a47aaee00631052242bb2baac9260a5c2ef5e0e8c9f",
+   "minimum": 22
+  },
+  "Y": {
+   "file": "round1/Y/choice.py",
+   "bytes": 4912,
+   "sha256": "df3bea6d20c34bc9a86acc648918660e39ebb74f50ce1e07b63129a4c3748301",
+   "wins": {
+    "jepa": 22,
+    "push": 23,
+    "pen": 24,
+    "cube": 24,
+    "airpods": 24
+   },
+   "n": 24,
+   "total": 117,
+   "clean": {
+    "jepa": 5,
+    "push": 5,
+    "pen": 5,
+    "cube": 5,
+    "airpods": 5
+   },
+   "shifted": {
+    "jepa": 17,
+    "push": 18,
+    "pen": 19,
+    "cube": 19,
+    "airpods": 19
+   },
+   "improved": {
+    "jepa": 16,
+    "push": 16,
+    "pen": 1,
+    "cube": 12,
+    "airpods": 2
+   },
+   "lost": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "errors": {
+    "ValueError missing perturbation": 1
+   },
+   "log_sha": "a26c9c247e42d58c14d2a41ac46728b43f041a0144f63e6c42552f6fbcc99d17",
+   "minimum": 22
+  },
+  "Z": {
+   "file": "round1/Z/choice.py",
+   "bytes": 4919,
+   "sha256": "66b4a7783735a094bee7667e3e28f1a4a34b7dda5291b592c0e916fc83354de5",
+   "wins": {
+    "jepa": 22,
+    "push": 23,
+    "pen": 24,
+    "cube": 24,
+    "airpods": 24
+   },
+   "n": 24,
+   "total": 117,
+   "clean": {
+    "jepa": 5,
+    "push": 5,
+    "pen": 5,
+    "cube": 5,
+    "airpods": 5
+   },
+   "shifted": {
+    "jepa": 17,
+    "push": 18,
+    "pen": 19,
+    "cube": 19,
+    "airpods": 19
+   },
+   "improved": {
+    "jepa": 16,
+    "push": 16,
+    "pen": 1,
+    "cube": 12,
+    "airpods": 2
+   },
+   "lost": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "errors": {
+    "ValueError missing perturbation": 1
+   },
+   "log_sha": "50967559c1cdd4d62dd458ee084ad1d58582ddd2822da4d407b874d4f9370c13",
+   "minimum": 22
+  }
+ },
+ "selected": "W",
+ "sha256": "058a49224e768909a8d18188c23ae74365da2b699c20ff16c199e382e343b9f2"
+}

@@ -1,0 +1,232 @@
+{
+ "stage": 2,
+ "results": {
+  "parent": {
+   "file": "round1/winner.py",
+   "bytes": 4913,
+   "sha256": "058a49224e768909a8d18188c23ae74365da2b699c20ff16c199e382e343b9f2",
+   "wins": {
+    "jepa": 40,
+    "push": 40,
+    "pen": 40,
+    "cube": 40,
+    "airpods": 40
+   },
+   "n": 40,
+   "total": 200,
+   "clean": {
+    "jepa": 8,
+    "push": 8,
+    "pen": 8,
+    "cube": 8,
+    "airpods": 8
+   },
+   "shifted": {
+    "jepa": 32,
+    "push": 32,
+    "pen": 32,
+    "cube": 32,
+    "airpods": 32
+   },
+   "improved": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "lost": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "errors": {},
+   "log_sha": "5e062099801611f90d8e1afbdb67ed2ec4abb68e074f25f4c9bdce21bd7e1b58",
+   "minimum": 40
+  },
+  "R": {
+   "file": "round2/R/choice.py",
+   "bytes": 4899,
+   "sha256": "d37ddd8d03ec0f0a130292eda81787667f333e96a262acfb222df121357fc118",
+   "wins": {
+    "jepa": 40,
+    "push": 40,
+    "pen": 40,
+    "cube": 40,
+    "airpods": 40
+   },
+   "n": 40,
+   "total": 200,
+   "clean": {
+    "jepa": 8,
+    "push": 8,
+    "pen": 8,
+    "cube": 8,
+    "airpods": 8
+   },
+   "shifted": {
+    "jepa": 32,
+    "push": 32,
+    "pen": 32,
+    "cube": 32,
+    "airpods": 32
+   },
+   "improved": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "lost": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "errors": {},
+   "log_sha": "e81eecc094adce35f95a40a178798a6af5019e35931732c0345e5b35529d2926",
+   "minimum": 40
+  },
+  "S": {
+   "file": "round2/S/choice.py",
+   "bytes": 4907,
+   "sha256": "b7d423280b0ec6765ae6380b0a0ad3dfc53114f15b0723e234df4e2d9edabba3",
+   "wins": {
+    "jepa": 40,
+    "push": 40,
+    "pen": 40,
+    "cube": 40,
+    "airpods": 40
+   },
+   "n": 40,
+   "total": 200,
+   "clean": {
+    "jepa": 8,
+    "push": 8,
+    "pen": 8,
+    "cube": 8,
+    "airpods": 8
+   },
+   "shifted": {
+    "jepa": 32,
+    "push": 32,
+    "pen": 32,
+    "cube": 32,
+    "airpods": 32
+   },
+   "improved": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "lost": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "errors": {},
+   "log_sha": "fc7deba48b0d505121f3d5f56cb6399ef9007ed6f1626caab67c0a4ce61d7649",
+   "minimum": 40
+  },
+  "T": {
+   "file": "round2/T/choice.py",
+   "bytes": 4922,
+   "sha256": "9713b9be782a8b3846a0d1e8491f688c8e1d864a81fbf0c22f4ae5ef128f10b1",
+   "wins": {
+    "jepa": 40,
+    "push": 40,
+    "pen": 40,
+    "cube": 40,
+    "airpods": 40
+   },
+   "n": 40,
+   "total": 200,
+   "clean": {
+    "jepa": 8,
+    "push": 8,
+    "pen": 8,
+    "cube": 8,
+    "airpods": 8
+   },
+   "shifted": {
+    "jepa": 32,
+    "push": 32,
+    "pen": 32,
+    "cube": 32,
+    "airpods": 32
+   },
+   "improved": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "lost": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "errors": {},
+   "log_sha": "18e19400b394903b5b23df9be119e0ee87fa2f6b7f440eb74a62520a6d21570f",
+   "minimum": 40
+  },
+  "U": {
+   "file": "round2/U/choice.py",
+   "bytes": 4856,
+   "sha256": "c9a5e9f574d2e28f282012ba5824153257cf784be04782c5ba9ff224e469e530",
+   "wins": {
+    "jepa": 40,
+    "push": 40,
+    "pen": 40,
+    "cube": 40,
+    "airpods": 40
+   },
+   "n": 40,
+   "total": 200,
+   "clean": {
+    "jepa": 8,
+    "push": 8,
+    "pen": 8,
+    "cube": 8,
+    "airpods": 8
+   },
+   "shifted": {
+    "jepa": 32,
+    "push": 32,
+    "pen": 32,
+    "cube": 32,
+    "airpods": 32
+   },
+   "improved": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "lost": {
+    "jepa": 0,
+    "push": 0,
+    "pen": 0,
+    "cube": 0,
+    "airpods": 0
+   },
+   "errors": {},
+   "log_sha": "748caafc1428cd607bd9da73792517fd15af91b1359e96a4626ff89c58ce3000",
+   "minimum": 40
+  }
+ },
+ "selected": "U",
+ "sha256": "c9a5e9f574d2e28f282012ba5824153257cf784be04782c5ba9ff224e469e530"
+}

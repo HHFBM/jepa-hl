@@ -1,0 +1,34 @@
+{
+ "time": "2026-12-29T10:18:11.742794+00:00",
+ "policy": {
+  "file": "heldout/policy.py",
+  "bytes": 4856,
+  "sha256": "c9a5e9f574d2e28f282012ba5824153257cf784be04782c5ba9ff224e469e530"
+ },
+ "baseline": {
+  "file": "seed.py",
+  "bytes": 4955,
+  "sha256": "4997454dcd717783b85370a2f399d76c5e6bc543a020f863460d2a7dbd4612b1"
+ },
+ "files": {
+  "arena.py": "8b68609860c578137115165f59d2744263d046396c33cacce5474e3f4f036cce",
+  "judge.py": "f33f051efafe0c6bb3b83086a9d212899c19963d899444e9051ca2c7f57f6d35",
+  "scene/airpods.xml": "0ae8533ed78306d32fbfba9124dfb023559c41dbaaea3e42838edfaf79dd8605",
+  "scene/cube.xml": "dfeee81a0a1360b99d06755deac8a975372320f5ad388f06e6b6c3677092cb78",
+  "scene/jepa.xml": "011308752e45ff42b709c0dc636be677079f72e9ed5b0efbbf06f423a14fe50e",
+  "scene/lod/base_link.stl": "559f648cc9af0b4a610eb44cf1dda80d1218d5e2b5a04e159204549720dfe9ef",
+  "scene/lod/gripper_base.stl": "974a624fe32518b7e1ba18be90e49d0555037f92c63e179c8c0c1f14444f80b0",
+  "scene/lod/gripper_link1.stl": "8dd401ee36bb13193f60aac151fff98955c6b8ddbc4489c08ba78b0a656f577e",
+  "scene/lod/gripper_link2.stl": "9da1b2a1dc4a36c60f78be519d14756d43189f76dac970506f60365f62a1c45b",
+  "scene/lod/LICENSE": "247944c63de1573653722ba784f96123da267105b7b48577e0c8826a24b809f6",
+  "scene/lod/link1.stl": "73d552ec02fccd3def21d15b02776bd8ddd789409ec23aa2ab9c5ac9c3a292a3",
+  "scene/lod/link2.stl": "f2692162d31235eb304f7e3b29bf540da011db05aad10de2a1281624985aca37",
+  "scene/lod/link3.stl": "a4f8871a01520bec2b9ef7cfa08ac72d36a5d69445bf964d69f37e02cd007748",
+  "scene/lod/link4.stl": "3e893d94dd5f3728f096c0074fd36b22301edfdbec05580f7f8adbd9e5d9678e",
+  "scene/lod/link5.stl": "e454b67662fb81c59a51d5fc5cbd1d2a16a07f9b3555bf030cc2fc31db714a75",
+  "scene/lod/link6.stl": "ff693015ff5a66ffe9072455cf760949973dc5747e8ab752ed6b69cdb9322f69",
+  "scene/pen.xml": "3ba9540468f51776cd8c9739212f9f6af75cd019aacb6b883c37945e4d470172"
+ },
+ "n": 1000,
+ "paired_baseline": 100
+}
